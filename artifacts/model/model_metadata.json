@@ -1,0 +1,13 @@
+{
+    "model_type": "GradientBoostingClassifier",
+    "best_params": {
+        "learning_rate": 0.1,
+        "max_depth": 5,
+        "n_estimators": 200,
+        "subsample": 0.8
+    },
+    "roc_auc": 0.955,
+    "decision_threshold": 0.2,
+    "trained_on": "2026-01-16T14:02:12.241475",
+    "notes": "Recall-prioritized model for credit default detection"
+}
